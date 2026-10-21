@@ -1,0 +1,7 @@
+.claude/types/
+.claude-plugin/types/
+node_modules/
+empirehud.config.json
+*.jsonl
+*.log
+.DS_Store

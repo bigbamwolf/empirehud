@@ -1,0 +1,11 @@
+{
+  "name": "empirehud",
+  "version": "0.1.0",
+  "description": "Live HUD for Claude Code: animated flow map of each turn, machine vitals, optional launchd job radar, and a subagent model router in watch mode",
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "Arwin Bagaslao",
+    "url": "https://github.com/bigbamwolf"
+  }
+}

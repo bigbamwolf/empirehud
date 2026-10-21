@@ -1,0 +1,37 @@
+{
+  "title": "Empire HUD",
+  "userLabel": "You",
+  "openOnStart": true,
+  "utcOffsetHours": null,
+  "vitals": { "enabled": true },
+  "jobs": {
+    "enabled": false,
+    "labelPrefixes": ["com.example.", "com.myteam."],
+    "refreshMs": 300000,
+    "fixQueue": {
+      "enabled": false,
+      "file": "~/.local/state/taskq/queue.jsonl",
+      "titlePattern": "AUTO FIX: (\\S+)"
+    }
+  },
+  "heavyQueue": {
+    "enabled": false,
+    "lockFile": "~/.local/state/heavy/heavy.lock",
+    "waitFile": "~/.local/state/heavy/heavy.hiwait",
+    "logFile": "~/.local/state/heavy/heavy.log",
+    "statusCommand": ["python3", "~/bin/slot.py", "--status"],
+    "wrapperScript": "with_slot.py"
+  },
+  "router": {
+    "enabled": true,
+    "live": false,
+    "logFile": "~/.local/state/empirehud/router_watch.jsonl",
+    "models": { "top": "opus", "mid": "sonnet", "light": "haiku" },
+    "pinnedAgents": ["Plan", "security-reviewer"],
+    "lightAgents": ["Explore", "statusline-setup", "claude-code-guide"],
+    "pinnedPattern": "\\b(production|deploy|payment|billing|migration|credentials?)\\b",
+    "heavyPattern": "\\b(architect|design|plan|refactor|debug|root cause|strategy|audit|build)\\b",
+    "lookupPattern": "\\b(find|search|grep|list|locate|count|check|status|look up|scan|read)\\b"
+  },
+  "debug": { "paneDimsFile": "" }
+}
